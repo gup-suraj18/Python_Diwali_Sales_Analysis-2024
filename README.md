@@ -1,2 +1,4 @@
-# Python_Diwali_Sales_Analysis-2024
-Diwali Sales Analysis using Python - Performed data cleaning, exploratory data analysis (EDA), and visualization to identify customer purchase behavior and business insights.
+# Python_Diwali_Sales_Analysis
+Python project for beginners- Analyze Diwali sales data to improve customer experience and sales
+
+## Watch complete tutorial video: https://www.youtube.com/watch?v=KgCgpCIOkIs
